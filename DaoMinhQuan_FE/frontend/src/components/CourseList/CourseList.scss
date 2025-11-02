@@ -1,0 +1,13 @@
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 24px;
+}
+
+.no-course {
+  text-align: center;
+  font-size: 1rem;
+  color: #777;
+  margin-top: 40px;
+}
